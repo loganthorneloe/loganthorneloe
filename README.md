@@ -6,7 +6,7 @@ Previously, I worked on ML infrastructure at Microsoft and researched AI applica
 
 I also write [AI for Software Engineers](https://aiforswes.com/subscribe), a bestselling Substack newsletter to help engineers understand AI.
 
-Learn more about me [here](https://loganthorneloe.com).
+Learn more about me [here](https://thorneloe.ai).
 
 ### Contact
 
